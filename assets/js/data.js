@@ -23,7 +23,9 @@ const IMG = {
   tejido_negro:'1636716018862-6f00a2ab375b',
   tejido_hueso:'1602706294170-1fed8eecd9f9',
   buzo_barba:  '1688111421205-a0a85415b224',
-  buzo_gris:   '1564557287817-3785e38ec1f5'
+  buzo_gris:   '1564557287817-3785e38ec1f5',
+  polo_sastre: '1622622016645-7b7065e7c129',
+  buzo_stack:  '1581655353466-d5ad6765dd37'
 };
 
 /* ---------- Colecciones ---------- */
@@ -69,7 +71,7 @@ const PRODUCTS = [
     collection: 'heritage',
     category: 'Camisetas',
     price: 189000,
-    images: ['1776269025192-b812d8793d89', IMG.tejido_rayas, IMG.postes],
+    images: [IMG.tejido_rayas, IMG.pelota_det, IMG.postes],
     colors: [
       { name: 'Granate / Crema', hex: '#8B1F2B' },
       { name: 'Verde botella', hex: '#12291F' }
@@ -93,7 +95,7 @@ const PRODUCTS = [
     collection: 'heritage',
     category: 'Camisetas',
     price: 195000,
-    images: ['1729871447983-50996d53db2c', IMG.tejido_marron, IMG.atletas],
+    images: [IMG.tejido_marron, IMG.pelota_mano, IMG.postes],
     colors: [
       { name: 'Verde botella / Oro', hex: '#12291F' },
       { name: 'Negro / Oro', hex: '#1A1A18' }
@@ -117,7 +119,7 @@ const PRODUCTS = [
     collection: 'heritage',
     category: 'Camisetas',
     price: 182000,
-    images: ['1631021825693-64017b6067c1', IMG.tejido_blanco, IMG.bw_mujeres],
+    images: [IMG.tejido_blanco, IMG.pelota_det, IMG.postes],
     colors: [
       { name: 'Celeste / Blanco', hex: '#7FA3C3' },
       { name: 'Cal', hex: '#F2EFE9' }
@@ -139,7 +141,7 @@ const PRODUCTS = [
     collection: 'heritage',
     category: 'Camisetas',
     price: 199000,
-    images: ['1652107945878-73afa1eba6ad', IMG.tejido_negro, IMG.atletas],
+    images: [IMG.tejido_negro, IMG.pelota_pas, IMG.postes],
     colors: [
       { name: 'Negro / Granate', hex: '#1A1A18' },
       { name: 'Granate', hex: '#8B1F2B' }
@@ -163,7 +165,7 @@ const PRODUCTS = [
     collection: 'heritage',
     category: 'Camisetas',
     price: 175000,
-    images: ['1715313676043-0b1160af0d6a', IMG.tejido_hueso, IMG.pelota_mano],
+    images: [IMG.tejido_hueso, IMG.pelota_mano, IMG.postes],
     colors: [
       { name: 'Crema / Marrón', hex: '#DBD5C8' },
       { name: 'Hueso', hex: '#EDE8DE' }
@@ -185,7 +187,7 @@ const PRODUCTS = [
     collection: 'heritage',
     category: 'Camisetas',
     price: 186000,
-    images: ['1652107958116-c50793d81b0f', IMG.tejido_color, IMG.postes],
+    images: [IMG.tejido_color, IMG.pelota_cuero, IMG.postes],
     colors: [
       { name: 'Bordó / Cal', hex: '#6E1B22' },
       { name: 'Verde / Cal', hex: '#1C3A2A' }
@@ -209,7 +211,7 @@ const PRODUCTS = [
     collection: 'clasicas',
     category: 'Camisetas',
     price: 145000,
-    images: ['1782611538903-e711d32b1f88', IMG.tejido_rayas, IMG.pasto],
+    images: [IMG.tejido_gris, IMG.pasto, IMG.postes],
     colors: [
       { name: 'Verde botella / Cal', hex: '#12291F' },
       { name: 'Granate / Cal', hex: '#8B1F2B' },
@@ -233,7 +235,7 @@ const PRODUCTS = [
     collection: 'clasicas',
     category: 'Camisetas',
     price: 132000,
-    images: ['1614010966237-74489a16848b', IMG.tejido_negro, IMG.pelota_det],
+    images: [IMG.tejido_negro, IMG.pelota_det, IMG.pasto],
     colors: [
       { name: 'Verde botella', hex: '#12291F' },
       { name: 'Negro', hex: '#1A1A18' },
@@ -256,7 +258,7 @@ const PRODUCTS = [
     collection: 'clasicas',
     category: 'Camisetas',
     price: 128000,
-    images: ['1620853313566-e91fe0f3b634', IMG.tejido_hueso, IMG.equipo_rugby],
+    images: [IMG.polo_sastre, IMG.tejido_hueso, IMG.pasto],
     colors: [
       { name: 'Azul clubhouse', hex: '#2C4257' },
       { name: 'Verde botella', hex: '#12291F' },
@@ -279,7 +281,7 @@ const PRODUCTS = [
     collection: 'clasicas',
     category: 'Camisetas',
     price: 152000,
-    images: ['1652107983841-53be490777ce', IMG.tejido_blanco, IMG.atletas],
+    images: [IMG.tejido_marron, IMG.tejido_blanco, IMG.postes],
     colors: [
       { name: 'Cal / Verde', hex: '#F2EFE9' },
       { name: 'Cal / Granate', hex: '#EDE8DE' }
@@ -301,7 +303,7 @@ const PRODUCTS = [
     collection: 'clasicas',
     category: 'Camisetas',
     price: 118000,
-    images: ['1512299286776-c18be8ed6a1a', IMG.tejido_gris, IMG.pelota_pas],
+    images: [IMG.tejido_gris, IMG.pelota_pas, IMG.postes],
     colors: [
       { name: 'Gris cantera', hex: '#6B7570' },
       { name: 'Verde botella', hex: '#12291F' }
@@ -323,7 +325,7 @@ const PRODUCTS = [
     collection: 'clasicas',
     category: 'Camisetas',
     price: 158000,
-    images: ['1574618471715-61c6b64aaf31', IMG.tejido_marron, IMG.postes],
+    images: [IMG.tejido_marron, IMG.pelota_det, IMG.postes],
     colors: [
       { name: 'Verde botella / Bronce', hex: '#12291F' },
       { name: 'Negro / Bronce', hex: '#1A1A18' }
@@ -348,7 +350,7 @@ const PRODUCTS = [
     collection: 'campo',
     category: 'Shorts',
     price: 86000,
-    images: ['1574618519056-4f25ec2711f4', IMG.pasto, IMG.tejido_gris],
+    images: [IMG.tejido_gris, IMG.pasto, IMG.postes],
     colors: [
       { name: 'Verde botella', hex: '#12291F' },
       { name: 'Negro', hex: '#1A1A18' },
@@ -372,7 +374,7 @@ const PRODUCTS = [
     collection: 'campo',
     category: 'Shorts',
     price: 79000,
-    images: ['1779488401655-cf246bdbcfd0', IMG.tejido_hueso, IMG.equipo_rugby],
+    images: [IMG.tejido_hueso, IMG.pasto, IMG.postes],
     colors: [
       { name: 'Caqui', hex: '#8A7F63' },
       { name: 'Marino', hex: '#243447' },
@@ -395,7 +397,7 @@ const PRODUCTS = [
     collection: 'campo',
     category: 'Pantalones',
     price: 142000,
-    images: ['1785926262431-ad6a88990c2e', IMG.tejido_negro, IMG.postes],
+    images: [IMG.tejido_negro, IMG.pelota_mano, IMG.postes],
     colors: [
       { name: 'Verde oliva', hex: '#4A503C' },
       { name: 'Negro', hex: '#1A1A18' }
@@ -417,7 +419,7 @@ const PRODUCTS = [
     collection: 'campo',
     category: 'Pantalones',
     price: 119000,
-    images: ['1587249247014-079373c40427', IMG.tejido_gris, IMG.buzo_gris],
+    images: [IMG.tejido_gris, IMG.pelota_pas, IMG.postes],
     colors: [
       { name: 'Gris cantera', hex: '#6B7570' },
       { name: 'Verde botella', hex: '#12291F' },
@@ -440,7 +442,7 @@ const PRODUCTS = [
     collection: 'campo',
     category: 'Shorts',
     price: 72000,
-    images: ['1602190420103-683df5093e86', IMG.pasto, IMG.tejido_blanco],
+    images: [IMG.tejido_negro, IMG.pasto, IMG.postes],
     colors: [
       { name: 'Negro', hex: '#1A1A18' },
       { name: 'Cal', hex: '#F2EFE9' }
@@ -464,7 +466,7 @@ const PRODUCTS = [
     collection: 'abrigo',
     category: 'Buzos',
     price: 168000,
-    images: ['1614214191247-5b2d3a734f1b', IMG.tejido_gris, IMG.reflectores],
+    images: [IMG.buzo_stack, IMG.tejido_gris, IMG.reflectores],
     colors: [
       { name: 'Gris cantera', hex: '#6B7570' },
       { name: 'Verde botella', hex: '#12291F' },
@@ -512,7 +514,7 @@ const PRODUCTS = [
     collection: 'abrigo',
     category: 'Camperas',
     price: 215000,
-    images: ['1615397587950-3cbb55f95b77', IMG.reflectores, IMG.tejido_blanco],
+    images: [IMG.tejido_blanco, IMG.reflectores, IMG.postes],
     colors: [
       { name: 'Cal', hex: '#F2EFE9' },
       { name: 'Verde botella', hex: '#12291F' }
@@ -534,7 +536,7 @@ const PRODUCTS = [
     collection: 'abrigo',
     category: 'Camperas',
     price: 289000,
-    images: ['1614188443402-8b9bf8dc7f97', IMG.reflectores, IMG.tejido_negro],
+    images: [IMG.tejido_negro, IMG.reflectores, IMG.postes],
     colors: [
       { name: 'Negro', hex: '#1A1A18' },
       { name: 'Verde botella', hex: '#12291F' }
@@ -558,7 +560,7 @@ const PRODUCTS = [
     collection: 'abrigo',
     category: 'Buzos',
     price: 172000,
-    images: ['1611817757591-c3f345024273', IMG.tejido_marron, IMG.postes],
+    images: [IMG.tejido_gris, IMG.pelota_det, IMG.postes],
     colors: [
       { name: 'Gris cantera', hex: '#6B7570' },
       { name: 'Marino', hex: '#243447' },
@@ -581,7 +583,7 @@ const PRODUCTS = [
     collection: 'abrigo',
     category: 'Camperas',
     price: 248000,
-    images: ['1680292783974-a9a336c10366', IMG.reflectores, IMG.atletas],
+    images: [IMG.tejido_negro, IMG.reflectores, IMG.postes],
     colors: [
       { name: 'Negro', hex: '#1A1A18' },
       { name: 'Verde botella', hex: '#12291F' }
@@ -628,7 +630,7 @@ const PRODUCTS = [
     collection: 'accesorios',
     category: 'Gorras',
     price: 45000,
-    images: ['1678721938524-1a3ee398de2a', IMG.tejido_gris, IMG.atletas],
+    images: ['1678721938524-1a3ee398de2a', IMG.tejido_gris, IMG.pasto],
     colors: [
       { name: 'Negro / Cal', hex: '#1A1A18' },
       { name: 'Verde / Cal', hex: '#12291F' }
